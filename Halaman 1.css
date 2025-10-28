@@ -1,0 +1,106 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #b9c2ca; 
+    color: #0f0e0e;
+    line-height: 1.6; 
+}
+
+ul {
+    list-style: none; 
+    padding-left: 0;
+}
+
+/* Header */
+header {
+    width: 100%;
+}
+
+/* Kotak biru tua untuk Judul */
+.main-header {
+    background-color:rgb(6, 31, 251); 
+    color: rgb(252, 252, 252);
+    padding: 20px 0;
+    text-align: center;
+}
+
+.main-header h1 {
+    margin: 0;
+}
+
+/* Navigasi */
+nav {
+    background-color: #0d0d0d; 
+    color: rgb(249, 247, 247);
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.logo {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex; 
+    margin: 0;
+}
+
+nav li {
+    margin-left: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 5px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #0c18c0; 
+}
+
+
+main {
+    display: flex;
+    gap: 20px; 
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto; 
+}
+
+
+.artikel-container {
+    flex: 2; 
+    background-color: #f3eeee;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+/* Kolom Minuman  */
+aside {
+    flex: 1; 
+    background-color: #eef1f2; 
+    color: rgb(12, 10, 10);
+    padding: 20px;
+    border-radius: 5px;
+}
+
+
+aside ul {
+    margin-top: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #343a40; 
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+    width: 100%;
+}
